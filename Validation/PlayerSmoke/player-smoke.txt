@@ -1,0 +1,3 @@
+Scene booted from menu. Cast accepted: True. Living actors: 252.
+Hidden-window update sample: 12130 updates in 3.000s; average 0.25ms; maximum 46.56ms.
+Windows skips hidden-window rendering: these timings are NOT rendered FPS. Captures use an explicit render target with the same scene and Canvas. Synthetic stationary crowd, not mobile or combat worst-case performance.

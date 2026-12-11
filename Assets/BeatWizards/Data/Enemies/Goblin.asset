@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eb4b3319b811964d807624d8d9ed088, type: 3}
+  m_Name: Goblin
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.EnemyData
+  id: goblin
+  displayName: Goblin
+  health: 360
+  attackDamage: 12
+  speed: 0.7
+  attackRange: 0.6
+  attackIntervalBeats: 2
+  flying: 0
+  ranged: 0
+  greaterAffinity: 0
+  element: 4
+  boss: 0
+  majorBoss: 0
+  prefab: {fileID: 6424340994888761741, guid: d3ffe275ff70ec842af91f1e8d92f49e, type: 3}
+  sprite: {fileID: 21300000, guid: ba51c092dc320704ea15b1977581f1c8, type: 3}
+  visualSize: {x: 0.8, y: 0.8}
+  hitboxRadius: 0.4
+  tint: {r: 0.4, g: 0.7, b: 0.3, a: 1}
+  animation: {fileID: 0}
+  attackSound: {fileID: 0}
+  deathSound: {fileID: 0}
+  telegraphBeats: 0
+  projectileIntervalBeats: 0
+  projectileTravelBeats: 0
+  projectileHp: 0
+  projectileDamage: 0
+  projectileRadius: 0.65
+  reinforcement: {fileID: 0}
+  reinforcementCount: 0
+  reinforcementIntervalBeats: 0

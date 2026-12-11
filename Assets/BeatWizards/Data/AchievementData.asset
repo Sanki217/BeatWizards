@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49d417ad6006e6949b73918b352758aa, type: 3}
+  m_Name: AchievementData
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.AchievementData
+  entries:
+  - id: first-wave
+    label: Defend the first wave
+    trigger: 0
+    target: 1
+    unlockMageId: 
+  - id: wave-10
+    label: Clear wave 10
+    trigger: 0
+    target: 10
+    unlockMageId: cryomancer
+  - id: victory
+    label: Save Gimsgil
+    trigger: 1
+    target: 1
+    unlockMageId: 
+  - id: streak-100
+    label: Reach a 100 streak
+    trigger: 2
+    target: 100
+    unlockMageId: chronomancer
+  - id: streak-250
+    label: Reach a 250 streak
+    trigger: 2
+    target: 250
+    unlockMageId: 
+  - id: reactions-100
+    label: Trigger 100 reactions in a run
+    trigger: 3
+    target: 100
+    unlockMageId: stormcaller
+  - id: chain-25
+    label: Trigger a 25-reaction chain
+    trigger: 4
+    target: 25
+    unlockMageId: 
+  - id: healthy-victory
+    label: Win with every wave ending at 75% wall HP or better
+    trigger: 5
+    target: 0.75
+    unlockMageId: geomancer
+  - id: difficulty-10
+    label: Win difficulty 10
+    trigger: 6
+    target: 10
+    unlockMageId: 
+  - id: rank-splus
+    label: Earn an S+ rank
+    trigger: 7
+    target: 98
+    unlockMageId: 
+  - id: fire-100k
+    label: Deal 100,000 cumulative Fire damage
+    trigger: 8
+    target: 100000
+    unlockMageId: pyromancer

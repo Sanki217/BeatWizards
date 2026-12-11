@@ -1,0 +1,328 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7488932bc1b8db34d9eb22c76bb809fb, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.GameConfig
+  spells:
+  - {fileID: 11400000, guid: a84d36a8d99d8724fa4bb7da031cabad, type: 2}
+  - {fileID: 11400000, guid: 2aad880b2c449074783d442f97f0ee43, type: 2}
+  - {fileID: 11400000, guid: d7b0bd931b2bc2d428b59ff2ff0ffdd8, type: 2}
+  - {fileID: 11400000, guid: a171b0bbd2440f246b5835188dd1bed5, type: 2}
+  - {fileID: 11400000, guid: f96a2bc45dc9de1459cba49b25e4ef8f, type: 2}
+  - {fileID: 11400000, guid: de9c75da62126df4498e2e156c233438, type: 2}
+  - {fileID: 11400000, guid: 77488d8b7ce97714eb2658225dc659f5, type: 2}
+  - {fileID: 11400000, guid: 13551247238a424479d229c4257779ee, type: 2}
+  - {fileID: 11400000, guid: 4a48dad4d361d4c42a6adccd139fd202, type: 2}
+  - {fileID: 11400000, guid: 89f4dd6fb26f99d4ca61af906a2fe3b9, type: 2}
+  - {fileID: 11400000, guid: a2e63f5acc421c84c9a40748fad3410b, type: 2}
+  - {fileID: 11400000, guid: 346e37d9e952a0846954e3921f9d7bb6, type: 2}
+  - {fileID: 11400000, guid: 776cef05e5d9d024b8c21c317d04b5e6, type: 2}
+  - {fileID: 11400000, guid: 8780811ca543ef94ea2c76958ec32e9b, type: 2}
+  - {fileID: 11400000, guid: 39f350a3d80a2b442b97b3053e5a8f84, type: 2}
+  - {fileID: 11400000, guid: e5c8af95e3082e449b316503fcefcf25, type: 2}
+  reactions: {fileID: 11400000, guid: 6702a6dcbdf74f041846d7c0c22048a1, type: 2}
+  enemies:
+  - {fileID: 11400000, guid: bcfc5f2ead75a324d94c8f7227567823, type: 2}
+  - {fileID: 11400000, guid: 35e919df1f5195b4ab132a1fe20aa4ec, type: 2}
+  - {fileID: 11400000, guid: 9ea78230c6171b94f84d22d4c397b15f, type: 2}
+  - {fileID: 11400000, guid: 7cfc5d9c095303941bf6f7b72d15b6ba, type: 2}
+  - {fileID: 11400000, guid: 2705469a19534ad488e8ea0986308887, type: 2}
+  - {fileID: 11400000, guid: 6eae77a5e5a783e4cb6910fc33b86c73, type: 2}
+  - {fileID: 11400000, guid: a4fadbb0498db4e4a9667ebbd5fe2f77, type: 2}
+  - {fileID: 11400000, guid: 7fbf21c36a7331643b8b930cf7f6388d, type: 2}
+  - {fileID: 11400000, guid: f91a373dc4a516343a077b90559f5f50, type: 2}
+  - {fileID: 11400000, guid: 5ccb542f2b568d04f9b8ed9c69413d73, type: 2}
+  - {fileID: 11400000, guid: 461c7de5696b76640b2296b04dc21607, type: 2}
+  - {fileID: 11400000, guid: db110862f1f003a4b9363924bbf5f2f6, type: 2}
+  bosses:
+  - {fileID: 11400000, guid: f5b06196993c3174b91c809a2c38f25f, type: 2}
+  - {fileID: 11400000, guid: 7dba677fde401d94b8b6a43869c8646b, type: 2}
+  - {fileID: 11400000, guid: bbfbfbb34fc02d543bd4438b7ca669e7, type: 2}
+  - {fileID: 11400000, guid: 0859a144d1ada054ba0eee8785ce92ca, type: 2}
+  waves:
+  - {fileID: 11400000, guid: 733efcc0ae8b84a4aa2ae8006799de88, type: 2}
+  - {fileID: 11400000, guid: 55a66259e53763946975ba5fbeaa3905, type: 2}
+  - {fileID: 11400000, guid: 02527eca7f70d7649a54ecc439996c77, type: 2}
+  - {fileID: 11400000, guid: 1409f0d3b4e0b5a4c803b7ebdd1a444a, type: 2}
+  - {fileID: 11400000, guid: 1400e5de42e114644bcd541545224ab9, type: 2}
+  - {fileID: 11400000, guid: 3a788201dd97bc2419c9fcc0ce3ee564, type: 2}
+  - {fileID: 11400000, guid: 6ed2410fb37ee5f4a95f5354e96391db, type: 2}
+  - {fileID: 11400000, guid: a9fa0f228c2b67c458aa189d21810149, type: 2}
+  - {fileID: 11400000, guid: 221fbca6346f9db4ea5403fbbe312836, type: 2}
+  - {fileID: 11400000, guid: b374552d4da4a7948a2e8278b7f8d544, type: 2}
+  - {fileID: 11400000, guid: 2ccd5569adc39e84e9600fec2c8c4f9e, type: 2}
+  - {fileID: 11400000, guid: e4637bda5e6e7504c90fdbccc05fd3e0, type: 2}
+  - {fileID: 11400000, guid: 28cbdfaeab2f40342bcada6fc7b444b7, type: 2}
+  - {fileID: 11400000, guid: 8355a43bc9f0558498381e457e214d84, type: 2}
+  - {fileID: 11400000, guid: 9a6b419ca54cf8b4faacc3a4b7b6da8a, type: 2}
+  - {fileID: 11400000, guid: 7e79a89c54dc1144c938e9812c8f855c, type: 2}
+  - {fileID: 11400000, guid: da5cc25ffe2050344b24c2c460f38054, type: 2}
+  - {fileID: 11400000, guid: ae6f66608af3bd44e9163f0c9e81ed42, type: 2}
+  - {fileID: 11400000, guid: a2a0f22b8fa6e6a4a895edc288672c70, type: 2}
+  - {fileID: 11400000, guid: 57ab7945e32775a4ba7a6d1caaf162db, type: 2}
+  mages:
+  - {fileID: 11400000, guid: 5a1c9be3900f18346b5a885fd55fc466, type: 2}
+  - {fileID: 11400000, guid: 1964126ba6b350242b992cac90defe8e, type: 2}
+  - {fileID: 11400000, guid: aa434034ef47bb64088a3e0aa666b861, type: 2}
+  - {fileID: 11400000, guid: 96458c3110268a34486860d77b400ba2, type: 2}
+  - {fileID: 11400000, guid: a18419c34934066439ed7ffe272f6ecb, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: 7c04c6650d4522442a51294d6ef43407, type: 2}
+  - {fileID: 11400000, guid: 2741701d31b58ad479dcd2fcfef9b935, type: 2}
+  - {fileID: 11400000, guid: dc5d6654a30b2bc4f9f26549e11666c1, type: 2}
+  - {fileID: 11400000, guid: 342c9609db0c54445a6e7cbfd86b4427, type: 2}
+  - {fileID: 11400000, guid: a7c9606158d84494ab0572741933544e, type: 2}
+  - {fileID: 11400000, guid: 4e4181557847b7e42b0e6e8218b4eec6, type: 2}
+  - {fileID: 11400000, guid: 8588cc8426bdb284e84717ff2417cf32, type: 2}
+  - {fileID: 11400000, guid: eaa0c0b9dcf70694ebc17312daa7d045, type: 2}
+  - {fileID: 11400000, guid: 2e5b43b7f1764154b86d799345956612, type: 2}
+  - {fileID: 11400000, guid: ab1ed7544729e8c4eb27f80390617bed, type: 2}
+  - {fileID: 11400000, guid: a22185f37e4cdb04a880ea95f947b3df, type: 2}
+  - {fileID: 11400000, guid: e98522e1b909b9c40ae7c028b896d2ec, type: 2}
+  - {fileID: 11400000, guid: 695f473248e1cbf4f9596e9c9a357f24, type: 2}
+  - {fileID: 11400000, guid: 836574d56d8c40949a7717dab44adc01, type: 2}
+  - {fileID: 11400000, guid: 5bfc10cfaac48e04ba8e3135d8d24d60, type: 2}
+  - {fileID: 11400000, guid: 35f67e30868f6bb488928cd52e25812c, type: 2}
+  - {fileID: 11400000, guid: 6dfc15d44c6c61347b62c0ee8d436608, type: 2}
+  - {fileID: 11400000, guid: a6dd033af4e477440aeb4929e179b639, type: 2}
+  - {fileID: 11400000, guid: f2cb6757ad41a034bbb82bb06cd0687c, type: 2}
+  - {fileID: 11400000, guid: 045828d92c295594c89fb381d2562da3, type: 2}
+  - {fileID: 11400000, guid: cfc67587d0b419c42a49ba23c596b434, type: 2}
+  - {fileID: 11400000, guid: 67290c5798175d84585188a79d2ce3e2, type: 2}
+  - {fileID: 11400000, guid: 8ca5a0a9a9ce1b948b9b8361d507699a, type: 2}
+  - {fileID: 11400000, guid: 54b5b1b63e1b7534b8636ef329653cfc, type: 2}
+  - {fileID: 11400000, guid: f3dcbb1a8373a794a991faf1fc0d10b1, type: 2}
+  - {fileID: 11400000, guid: a36a491affac39644bfa0d5b3c5b10d6, type: 2}
+  - {fileID: 11400000, guid: 323931d1e742ca34faf720669ab30404, type: 2}
+  - {fileID: 11400000, guid: 05b69eb6348069847af2b9ff394d1b83, type: 2}
+  - {fileID: 11400000, guid: bddc5bc26c9835841b8f9dc91aa3121b, type: 2}
+  - {fileID: 11400000, guid: 8e766fc09e9036144ad01350d677c3aa, type: 2}
+  - {fileID: 11400000, guid: 88b5d0ce139fe4542bc93a5837a6f68c, type: 2}
+  - {fileID: 11400000, guid: 5dbec2316f101554b9c10ac354e452a7, type: 2}
+  - {fileID: 11400000, guid: 5fa1dab56811a1e47ae15e8a4b99368c, type: 2}
+  - {fileID: 11400000, guid: e1f6098173f1ba8438a09b432ff2ff65, type: 2}
+  - {fileID: 11400000, guid: 1519692fac994e946afd2e60eb9fcad8, type: 2}
+  - {fileID: 11400000, guid: e1787a2247eb47b4b8e1b6ebd8e2d2eb, type: 2}
+  - {fileID: 11400000, guid: 648df04d7f1cbca45a97b5b1b0d83ddc, type: 2}
+  - {fileID: 11400000, guid: 4831aa83592cbfc4daf360f9ae70f0b1, type: 2}
+  - {fileID: 11400000, guid: e85d665cb65dc654d9e8a4dae75a33f3, type: 2}
+  - {fileID: 11400000, guid: 06816102d7ea8544a90a38ea0ea6e114, type: 2}
+  difficulties: {fileID: 11400000, guid: 9ec640a99f01ad941bc344c2da47d830, type: 2}
+  achievements: {fileID: 11400000, guid: fa7bc39bb4de8664187d1880cf347ab9, type: 2}
+  rhythm:
+    perfectSeconds: 0.06
+    goodSeconds: 0.15
+    minimumWindowGapSeconds: 0.01
+    perfectDamage: 1.25
+    goodDamage: 1.1
+    offbeatDamage: 1
+    streakCoefficient: 0.025
+    overdriveThreshold: 30
+    overdriveDurationBeats: 16
+    overdriveDamage: 1.25
+    overdriveCharge: 1.5
+    overdriveCooldown: 0.5
+    singleCooldownBeats: 1
+    areaCooldownBeats: 4
+    utilityCooldownBeats: 12
+    minimumCooldownBeats: 0.25
+    maximumCooldownReduction: 0.75
+    chargeCapacity: 100
+    chargePerHp: 0.005
+    initialCharge: 0
+    ultimateDamageCharges: 0
+    audioStartLeadSeconds: 0.15
+    calibrationTaps: 12
+  combat:
+    greaterSame: 0.1
+    lesserSame: 0.55
+    neutral: 1
+    lesserOpposite: 1.45
+    greaterOpposite: 2
+    burnSeconds: 4
+    burnRawDpsFraction: 0.2
+    freezeSeconds: 4
+    freezeSlow: 0.4
+    shockSeconds: 4
+    shockAmplification: 0.3
+    shockMoveBonus: 0.2
+    stunSeconds: 1
+    maximumFreezeSlow: 0.9
+    miniSlow: 0.75
+    miniStun: 0.5
+    miniKnockback: 0.3
+    majorSlow: 0.4
+    majorStun: 0.2
+    majorKnockback: 0
+    majorStunRecoveryBeats: 1
+    maximumChainDepth: 12
+    maximumChainEvents: 4096
+    wallMaxHp: 1000
+    wallStartingFraction: 1
+    minimumWallHp: 1
+    maximumWallReduction: 0.8
+  economy:
+    startingGold: 100
+    preWaveShop: 0
+    offerCount: 4
+    bossChoiceCount: 3
+    rarities:
+    - name: Common
+      multiplier: 1
+      initialWeight: 42
+      finalWeight: 25
+      price: 50
+    - name: Uncommon
+      multiplier: 2
+      initialWeight: 30
+      finalWeight: 30
+      price: 100
+    - name: Rare
+      multiplier: 3
+      initialWeight: 18
+      finalWeight: 25
+      price: 200
+    - name: Epic
+      multiplier: 5
+      initialWeight: 8
+      finalWeight: 15
+      price: 350
+    - name: Legendary
+      multiplier: 8
+      initialWeight: 2
+      finalWeight: 5
+      price: 600
+    rarityFinalWave: 20
+    baseBudget: 200
+    budgetPerWave: 30
+    completionShare: 0.3
+    killShare: 0.2
+    wallShare: 0.5
+    rhythmShare: 0.05
+    goodAccuracyWeight: 0.5
+    inflationPerWave: 0.035
+    maximumDiscount: 0.6
+    minimumPrice: 1
+    rerollBase: 20
+    rerollIncrement: 10
+    minimumRerollPrice: 5
+    discountRerolls: 0
+    repairGoldPerPercent: 1
+    repairButtonFraction: 0.1
+    interestEnabled: 0
+    interestFraction: 0
+    bossRewardRarities: 02000000030000000300000004000000
+  scoring:
+    killWeight: 30
+    accuracyWeight: 25
+    wallWeight: 20
+    reactionWeight: 15
+    streakWeight: 10
+    reactionTarget: 100
+    streakTarget: 100
+    maximumNormalized: 100
+    numericScale: 1000
+    difficultyIncrement: 0.15
+    rankThresholds:
+    - 98
+    - 90
+    - 80
+    - 65
+    - 50
+    - 0
+    rankLabels:
+    - S+
+    - S
+    - A
+    - B
+    - C
+    - D
+  endless:
+    bpmPerWave: 2
+    maximumBpm: 240
+    hpPerWave: 1.12
+    countPerWave: 1.04
+    bossEveryWaves: 5
+    startingCount: 150
+    maximumSpawnCount: 1200
+    burstMinimum: 3
+    burstMaximum: 6
+    burstEverySeconds: 6
+    bossTimeFraction: 0.2
+    durationSeconds: {x: 75, y: 90}
+    pool:
+    - {fileID: 11400000, guid: bcfc5f2ead75a324d94c8f7227567823, type: 2}
+    - {fileID: 11400000, guid: 35e919df1f5195b4ab132a1fe20aa4ec, type: 2}
+    - {fileID: 11400000, guid: 9ea78230c6171b94f84d22d4c397b15f, type: 2}
+    - {fileID: 11400000, guid: 7cfc5d9c095303941bf6f7b72d15b6ba, type: 2}
+    - {fileID: 11400000, guid: 2705469a19534ad488e8ea0986308887, type: 2}
+    - {fileID: 11400000, guid: 6eae77a5e5a783e4cb6910fc33b86c73, type: 2}
+    - {fileID: 11400000, guid: a4fadbb0498db4e4a9667ebbd5fe2f77, type: 2}
+    - {fileID: 11400000, guid: 7fbf21c36a7331643b8b930cf7f6388d, type: 2}
+    - {fileID: 11400000, guid: f91a373dc4a516343a077b90559f5f50, type: 2}
+    - {fileID: 11400000, guid: 5ccb542f2b568d04f9b8ed9c69413d73, type: 2}
+    - {fileID: 11400000, guid: 461c7de5696b76640b2296b04dc21607, type: 2}
+    - {fileID: 11400000, guid: db110862f1f003a4b9363924bbf5f2f6, type: 2}
+    bossRotation:
+    - {fileID: 11400000, guid: f5b06196993c3174b91c809a2c38f25f, type: 2}
+    - {fileID: 11400000, guid: 7dba677fde401d94b8b6a43869c8646b, type: 2}
+    - {fileID: 11400000, guid: bbfbfbb34fc02d543bd4438b7ca669e7, type: 2}
+    - {fileID: 11400000, guid: 0859a144d1ada054ba0eee8785ce92ca, type: 2}
+  field:
+    bounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 18
+      height: 5
+    groundY: 0.5
+    flyingHeights: {x: 2, y: 4}
+    spawnX: 18
+    wallX: 0
+    initialEnemyPool: 80
+  presentation:
+    elementColors:
+    - {r: 1, g: 0.32, b: 0.15, a: 1}
+    - {r: 0.3, g: 0.75, b: 1, a: 1}
+    - {r: 1, g: 0.9, b: 0.3, a: 1}
+    - {r: 0.65, g: 0.43, b: 0.25, a: 1}
+    - {r: 0.5, g: 0.7, b: 0.5, a: 1}
+    statusVisualPrefabs:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    cameraSpeed: 18
+    beatPulse: 0.04
+    bobHeight: 0.07
+    hitFlashSeconds: 0.12
+    effectSeconds: 0.3
+    damageTextSeconds: 0.8
+    damageTextRise: 1
+    damageTextBaseHeight: 0.6
+    damageTextHeightStep: 0.45
+    damageTextHorizontalSpacing: 1.1
+    damageTextHeightSlots: 6
+    liftSeconds: 0.35
+    liftHeight: 0.8
+    hudRefreshSeconds: 0.1
+    effectOpacity: 0.45
+    beamVisualWidth: 0.12
+    cameraShake: 0.06
+    overdriveFlashOpacity: 0.06
+    effectPool: 80
+    textPool: 40
+    combatCamera: {x: 8, y: 2, z: -10}
+    cityCamera: {x: -8, y: 2, z: -10}
+    cameraSize: 6.4
+    telegraphFlashMinimum: 0.5
+    telegraphFlashAmplitude: 0.5

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="15" result="Passed" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-10 23:57:59Z" end-time="2026-12-10 23:58:01Z" duration="1.5226767">
+  <test-suite type="TestSuite" id="1022" name="Beat Wizards" fullname="Beat Wizards" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-10 23:57:59Z" end-time="2026-12-10 23:58:01Z" duration="1.522677" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1017" name="BeatWizards.PlayModeTests.dll" fullname="C:/PersonalShit/BeatWizards/BeatWizards/Library/ScriptAssemblies/BeatWizards.PlayModeTests.dll" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-10 23:57:59Z" end-time="2026-12-10 23:58:01Z" duration="1.512673" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="42340" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1018" name="BeatWizards" fullname="BeatWizards" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-10 23:57:59Z" end-time="2026-12-10 23:58:01Z" duration="1.511989" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1019" name="Tests" fullname="BeatWizards.Tests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-10 23:57:59Z" end-time="2026-12-10 23:58:01Z" duration="1.511667" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="GameplayTests" fullname="BeatWizards.Tests.GameplayTests" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-10 23:57:59Z" end-time="2026-12-10 23:58:01Z" duration="1.510254" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1012" name="AcceleratedFullVictoryEndlessAndDefeatFlow" fullname="BeatWizards.Tests.GameplayTests.AcceleratedFullVictoryEndlessAndDefeatFlow" methodname="AcceleratedFullVictoryEndlessAndDefeatFlow" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="250103952" result="Passed" start-time="2026-12-10 23:57:59Z" end-time="2026-12-10 23:58:00Z" duration="0.544069" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="AllDirectionalReactionsAndSameStatusRefresh" fullname="BeatWizards.Tests.GameplayTests.AllDirectionalReactionsAndSameStatusRefresh" methodname="AllDirectionalReactionsAndSameStatusRefresh" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="1286482146" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:00Z" duration="0.067225" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="AllSixteenSpellsHaveObservableGameplayEffects" fullname="BeatWizards.Tests.GameplayTests.AllSixteenSpellsHaveObservableGameplayEffects" methodname="AllSixteenSpellsHaveObservableGameplayEffects" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="1614176395" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:00Z" duration="0.065283" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="BossProjectileCanBeInterceptedWithoutChargeOrDoubleWallHit" fullname="BeatWizards.Tests.GameplayTests.BossProjectileCanBeInterceptedWithoutChargeOrDoubleWallHit" methodname="BossProjectileCanBeInterceptedWithoutChargeOrDoubleWallHit" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="184257471" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:00Z" duration="0.053088" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="CalibrationSubtractsSignedLateOffset" fullname="BeatWizards.Tests.GameplayTests.CalibrationSubtractsSignedLateOffset" methodname="CalibrationSubtractsSignedLateOffset" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="944087679" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:00Z" duration="0.049747" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="ChainLightningHitsAtMostTenDistinctEnemies" fullname="BeatWizards.Tests.GameplayTests.ChainLightningHitsAtMostTenDistinctEnemies" methodname="ChainLightningHitsAtMostTenDistinctEnemies" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="627644182" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:00Z" duration="0.048873" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="FailedCastsPreserveSelectionAndSuccessfulCastClearsBoth" fullname="BeatWizards.Tests.GameplayTests.FailedCastsPreserveSelectionAndSuccessfulCastClearsBoth" methodname="FailedCastsPreserveSelectionAndSuccessfulCastClearsBoth" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="1903736171" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:00Z" duration="0.046892" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="InspectorEditsChangeNextActionWithoutRegeneration" fullname="BeatWizards.Tests.GameplayTests.InspectorEditsChangeNextActionWithoutRegeneration" methodname="InspectorEditsChangeNextActionWithoutRegeneration" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="2001050435" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:00Z" duration="0.058731" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="MagePassivesUseSharedDamageAndControl" fullname="BeatWizards.Tests.GameplayTests.MagePassivesUseSharedDamageAndControl" methodname="MagePassivesUseSharedDamageAndControl" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="1489759242" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:00Z" duration="0.047980" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="OverkillDoesNotChargeAndUltimateNeverCharges" fullname="BeatWizards.Tests.GameplayTests.OverkillDoesNotChargeAndUltimateNeverCharges" methodname="OverkillDoesNotChargeAndUltimateNeverCharges" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="562739324" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:00Z" duration="0.046555" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="RecurringOverdriveAndChronomancerCrossings" fullname="BeatWizards.Tests.GameplayTests.RecurringOverdriveAndChronomancerCrossings" methodname="RecurringOverdriveAndChronomancerCrossings" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="780619623" result="Passed" start-time="2026-12-10 23:58:00Z" end-time="2026-12-10 23:58:01Z" duration="0.047298" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="ResistanceAndMajorBossStunRecovery" fullname="BeatWizards.Tests.GameplayTests.ResistanceAndMajorBossStunRecovery" methodname="ResistanceAndMajorBossStunRecovery" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="629519364" result="Passed" start-time="2026-12-10 23:58:01Z" end-time="2026-12-10 23:58:01Z" duration="0.050309" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="ShopLocksRepairsPurchasesAndSavedRestart" fullname="BeatWizards.Tests.GameplayTests.ShopLocksRepairsPurchasesAndSavedRestart" methodname="ShopLocksRepairsPurchasesAndSavedRestart" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="1584010935" result="Passed" start-time="2026-12-10 23:58:01Z" end-time="2026-12-10 23:58:01Z" duration="0.081884" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="StalePooledHitCannotDamageReusedActor" fullname="BeatWizards.Tests.GameplayTests.StalePooledHitCannotDamageReusedActor" methodname="StalePooledHitCannotDamageReusedActor" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="1180746102" result="Passed" start-time="2026-12-10 23:58:01Z" end-time="2026-12-10 23:58:01Z" duration="0.057400" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="UiRaycastsBlockCastButtonsButNotBattlefield" fullname="BeatWizards.Tests.GameplayTests.UiRaycastsBlockCastButtonsButNotBattlefield" methodname="UiRaycastsBlockCastButtonsButNotBattlefield" classname="BeatWizards.Tests.GameplayTests" runstate="Runnable" seed="585630264" result="Passed" start-time="2026-12-10 23:58:01Z" end-time="2026-12-10 23:58:01Z" duration="0.230662" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:\PersonalShit\BeatWizards\BeatWizards\Validation\playmode.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

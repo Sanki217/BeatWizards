@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ec1d1330d36dd44be1f8a7bddb48a4, type: 3}
+  m_Name: WindBlast
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.SpellData
+  id: spell-10
+  displayName: Wind Blast
+  element: 2
+  category: 2
+  damage: 0
+  radius: 0
+  width: 0
+  range: 0
+  minimumTravelSeconds: 0
+  speed: 0
+  durationSeconds: 3
+  status: 0
+  ignoreAffinity: 0
+  executeOrdinary: 0
+  knockback: 12
+  secondaryCount: 0
+  secondaryDamage: 0
+  secondaryRadius: 0
+  secondaryOffset: 0
+  secondaryDelayBeats: 1
+  chainStartRadius: 0
+  chainJumpRadius: 0
+  finalRadius: 0
+  shieldHp: 0
+  occupiedTargetChance: 0.8
+  icon: {fileID: 0}
+  visualPrefab: {fileID: 0}
+  castSound: {fileID: 0}
+  impactSound: {fileID: 0}
+  tuningNotes: Knockback is total outward displacement over Duration Seconds, before
+    upgrades and boss resistance. The sustained gust has no distance falloff and
+    affects enemies entering the field while active. Enemy movement and the field
+    boundary affect net travel. Knockback damage settles each beat and on gust expiry.

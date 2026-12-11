@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="17" result="Passed" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:48Z" duration="0.7005949">
+  <test-suite type="TestSuite" id="1000" name="Beat Wizards" fullname="Beat Wizards" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:48Z" duration="0.700595" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1021" name="BeatWizards.EditModeTests.dll" fullname="C:/PersonalShit/BeatWizards/BeatWizards/Library/ScriptAssemblies/BeatWizards.EditModeTests.dll" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:48Z" duration="0.692536" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="33724" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1022" name="BeatWizards" fullname="BeatWizards" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:48Z" duration="0.692173" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1023" name="Tests" fullname="BeatWizards.Tests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:48Z" duration="0.692031" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="RulesTests" fullname="BeatWizards.Tests.RulesTests" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:48Z" duration="0.691424" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1014" name="ClockCatchesUpInStableOrderAndPausePreservesPhase" fullname="BeatWizards.Tests.RulesTests.ClockCatchesUpInStableOrderAndPausePreservesPhase" methodname="ClockCatchesUpInStableOrderAndPausePreservesPhase" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="1315190313" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.041142" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="CompleteContentAndUniqueIds" fullname="BeatWizards.Tests.RulesTests.CompleteContentAndUniqueIds" methodname="CompleteContentAndUniqueIds" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="649610349" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.008688" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="CooldownCapFloorAndTradeoffScaling" fullname="BeatWizards.Tests.RulesTests.CooldownCapFloorAndTradeoffScaling" methodname="CooldownCapFloorAndTradeoffScaling" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="2110681043" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.002020" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1013" name="DelayedHitsAlignAfterMinimum" fullname="BeatWizards.Tests.RulesTests.DelayedHitsAlignAfterMinimum" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.002612" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1011" name="DelayedHitsAlignAfterMinimum(100)" fullname="BeatWizards.Tests.RulesTests.DelayedHitsAlignAfterMinimum(100)" methodname="DelayedHitsAlignAfterMinimum" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="2036438890" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000604" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1012" name="DelayedHitsAlignAfterMinimum(160)" fullname="BeatWizards.Tests.RulesTests.DelayedHitsAlignAfterMinimum(160)" methodname="DelayedHitsAlignAfterMinimum" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="1214891554" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000137" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1017" name="EveryUpgradeChangesAnAppliedStat" fullname="BeatWizards.Tests.RulesTests.EveryUpgradeChangesAnAppliedStat" methodname="EveryUpgradeChangesAnAppliedStat" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="1923448303" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000876" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1009" name="ExactTimingEdges" fullname="BeatWizards.Tests.RulesTests.ExactTimingEdges" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.004009" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1003" name="ExactTimingEdges(0.06d,Perfect)" fullname="BeatWizards.Tests.RulesTests.ExactTimingEdges(0.06d,Perfect)" methodname="ExactTimingEdges" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="519838578" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000496" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="ExactTimingEdges(-0.06d,Perfect)" fullname="BeatWizards.Tests.RulesTests.ExactTimingEdges(-0.06d,Perfect)" methodname="ExactTimingEdges" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="1118113532" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000143" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="ExactTimingEdges(0.06001d,Good)" fullname="BeatWizards.Tests.RulesTests.ExactTimingEdges(0.06001d,Good)" methodname="ExactTimingEdges" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="653136" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000121" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="ExactTimingEdges(0.15d,Good)" fullname="BeatWizards.Tests.RulesTests.ExactTimingEdges(0.15d,Good)" methodname="ExactTimingEdges" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="1662339293" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000089" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="ExactTimingEdges(-0.15d,Good)" fullname="BeatWizards.Tests.RulesTests.ExactTimingEdges(-0.15d,Good)" methodname="ExactTimingEdges" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="1817609419" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000079" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="ExactTimingEdges(0.15001d,Offbeat)" fullname="BeatWizards.Tests.RulesTests.ExactTimingEdges(0.15001d,Offbeat)" methodname="ExactTimingEdges" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="2031348436" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000092" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1010" name="ExpandedWindowsCannotReachAdjacentBeat" fullname="BeatWizards.Tests.RulesTests.ExpandedWindowsCannotReachAdjacentBeat" methodname="ExpandedWindowsCannotReachAdjacentBeat" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="2042838090" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.000163" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="SaveRoundTripBackupAndCorruptionRecovery" fullname="BeatWizards.Tests.RulesTests.SaveRoundTripBackupAndCorruptionRecovery" methodname="SaveRoundTripBackupAndCorruptionRecovery" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="1587571449" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:47Z" duration="0.034038" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="SetupRerunPreservesEditedAssetsSceneAndGuids" fullname="BeatWizards.Tests.RulesTests.SetupRerunPreservesEditedAssetsSceneAndGuids" methodname="SetupRerunPreservesEditedAssetsSceneAndGuids" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="1330386640" result="Passed" start-time="2026-12-10 23:57:47Z" end-time="2026-12-10 23:57:48Z" duration="0.567935" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Beat Wizards: missing content created; existing values and scene preserved.
+]]></output>
+            </test-case>
+            <test-case id="1018" name="ShortPerfectRunCannotOutrankFullPerfectRun" fullname="BeatWizards.Tests.RulesTests.ShortPerfectRunCannotOutrankFullPerfectRun" methodname="ShortPerfectRunCannotOutrankFullPerfectRun" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="965601772" result="Passed" start-time="2026-12-10 23:57:48Z" end-time="2026-12-10 23:57:48Z" duration="0.000629" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="SpawnCountsSeedAndNominalTimesAreTempoIndependent" fullname="BeatWizards.Tests.RulesTests.SpawnCountsSeedAndNominalTimesAreTempoIndependent" methodname="SpawnCountsSeedAndNominalTimesAreTempoIndependent" classname="BeatWizards.Tests.RulesTests" runstate="Runnable" seed="449880606" result="Passed" start-time="2026-12-10 23:57:48Z" end-time="2026-12-10 23:57:48Z" duration="0.015919" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:\PersonalShit\BeatWizards\BeatWizards\Validation\editmode.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

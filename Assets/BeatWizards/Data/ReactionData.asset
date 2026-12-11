@@ -1,0 +1,183 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99f3f7856c80dfa4ba937d55e1d0b553, type: 3}
+  m_Name: ReactionData
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.ReactionData
+  pairs:
+  - label: Thermal Shock
+    existingStatus: 2
+    incomingElement: 0
+    resultStatus: 0
+    damageMultiplier: 2
+    durationMultiplier: 1
+    strengthMultiplier: 1
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Wildfire
+    existingStatus: 3
+    incomingElement: 0
+    resultStatus: 1
+    damageMultiplier: 0
+    durationMultiplier: 1
+    strengthMultiplier: 1
+    tickMultiplier: 2
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Triple Burn
+    existingStatus: 4
+    incomingElement: 0
+    resultStatus: 1
+    damageMultiplier: 0
+    durationMultiplier: 1
+    strengthMultiplier: 3
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Deep Freeze
+    existingStatus: 1
+    incomingElement: 1
+    resultStatus: 2
+    damageMultiplier: 0
+    durationMultiplier: 1
+    strengthMultiplier: 1
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 1
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Spreading Frost
+    existingStatus: 3
+    incomingElement: 1
+    resultStatus: 2
+    damageMultiplier: 0
+    durationMultiplier: 2
+    strengthMultiplier: 1
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Extended Stun
+    existingStatus: 4
+    incomingElement: 1
+    resultStatus: 4
+    damageMultiplier: 0
+    durationMultiplier: 2
+    strengthMultiplier: 1
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Fire Explosion
+    existingStatus: 1
+    incomingElement: 2
+    resultStatus: 1
+    damageMultiplier: 0.5
+    durationMultiplier: 1
+    strengthMultiplier: 1
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Ice Explosion
+    existingStatus: 2
+    incomingElement: 2
+    resultStatus: 2
+    damageMultiplier: 0.5
+    durationMultiplier: 1
+    strengthMultiplier: 1
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Earth Explosion
+    existingStatus: 4
+    incomingElement: 2
+    resultStatus: 4
+    damageMultiplier: 0.5
+    durationMultiplier: 1
+    strengthMultiplier: 1
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Spreading Burn
+    existingStatus: 1
+    incomingElement: 3
+    resultStatus: 1
+    damageMultiplier: 0
+    durationMultiplier: 1
+    strengthMultiplier: 1.5
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Shatter
+    existingStatus: 2
+    incomingElement: 3
+    resultStatus: 0
+    damageMultiplier: 2
+    durationMultiplier: 1
+    strengthMultiplier: 1
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}
+  - label: Extended Stun
+    existingStatus: 3
+    incomingElement: 3
+    resultStatus: 4
+    damageMultiplier: 0
+    durationMultiplier: 2
+    strengthMultiplier: 1
+    tickMultiplier: 1
+    radius: 2
+    delayBeats: 1
+    impactCount: 3
+    fullFreeze: 0
+    visualPrefab: {fileID: 0}
+    sound: {fileID: 0}

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ec1d1330d36dd44be1f8a7bddb48a4, type: 3}
+  m_Name: Thunderstorm
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.SpellData
+  id: spell-11
+  displayName: Thunderstorm
+  element: 2
+  category: 3
+  damage: 700
+  radius: 2.4
+  width: 0
+  range: 0
+  minimumTravelSeconds: 0
+  speed: 0
+  durationSeconds: 5
+  status: 0
+  ignoreAffinity: 0
+  executeOrdinary: 1
+  knockback: 0
+  secondaryCount: 3
+  secondaryDamage: 0
+  secondaryRadius: 0
+  secondaryOffset: 0
+  secondaryDelayBeats: 1
+  chainStartRadius: 0
+  chainJumpRadius: 0
+  finalRadius: 0
+  shieldHp: 0
+  occupiedTargetChance: 1
+  icon: {fileID: 0}
+  visualPrefab: {fileID: 0}
+  castSound: {fileID: 0}
+  impactSound: {fileID: 0}
+  tuningNotes: Damage is raw HP, or HP/sec for Fire Wall, Flame Channel, Ice Rain
+    and Blizzard. Radius is center distance. Secondary fields apply to Meteorite,
+    Chain Lightning, Thunderstorm and Pillar Eruption. Secondary Count sets ultimate
+    strikes per beat. Shield HP applies only to Ice Barrier; final
+    radius/speed only to Rolling Boulder. Width applies to fire fields/beam and Stone
+    Wall. Other zero fields are unused. Category cooldown is in GameConfig.

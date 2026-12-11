@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a244ea33a58f4e54089a98d14168e363, type: 3}
+  m_Name: 14_GaleForce
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.UpgradeData
+  id: upgrade-14
+  displayName: Gale Force
+  description: Effects shown in the shop are calculated from these modifiers and
+    the central rarity scale. Values are fractions; cooldown stats are reduction,
+    WallReduction is percentage points, Regeneration is max-HP fraction per beat.
+    Trade-off effects do not scale with rarity.
+  icon: {fileID: 0}
+  modifiers:
+  - stat: 13
+    amount: 0.1
+  fixedTradeoff: 0
+  chooseElement: 0
+  minimumRarity: 0
+  maximumRarity: 4
+  stackLimit: 0
+  unlockAchievement: 

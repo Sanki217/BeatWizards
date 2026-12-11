@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b51c45430b7db934cbe1d82c1616417d, type: 3}
+  m_Name: Chronomancer
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.MageData
+  id: chronomancer
+  displayName: Chronomancer
+  unlockAchievement: streak-100
+  kind: 4
+  description: "Perfect Harmony: alternate elements on Perfect casts for two streak
+    points.\nAcceleration: Overdrive every 20 points.\nEternal Rhythm: Overdrive
+    lasts 24 beats.\nWeakness: base spell damage \xD70.85."
+  weakElement: 4
+  weakness: 0
+  baseDamageMultiplier: 0.85
+  deathExplosionHpFraction: 0
+  burningTargetBonus: 0
+  burnReactionChargeBonus: 0
+  deathExplosionRadius: 0
+  progressiveFreeze: 0
+  freezeReactionBonus: 0
+  shieldMultiplier: 1
+  conductivityRawFraction: 0
+  perfectCooldownReductionBeats: 0
+  conductivityRadius: 0
+  conductivityTargets: 0
+  removeShockSpeed: 0
+  knockbackDamagePerUnit: 0
+  aftershockRawFraction: 0
+  wallHealthBonus: 0
+  aftershockRadius: 0
+  alternatePerfectPoints: 2
+  overdriveThreshold: 20
+  overdriveDurationBeats: 24
+  sprite: {fileID: 0}
+  icon: {fileID: 0}
+  animation: {fileID: 0}
+  theme: {fileID: 0}

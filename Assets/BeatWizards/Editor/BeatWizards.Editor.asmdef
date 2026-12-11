@@ -1,0 +1,1 @@
+{"name":"BeatWizards.Editor","references":["BeatWizards","Unity.InputSystem","Unity.TextMeshPro","Unity.ugui"],"includePlatforms":["Editor"]}

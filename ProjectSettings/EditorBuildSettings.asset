@@ -4,6 +4,9 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/BeatWizards/Scenes/BeatWizards.unity
+    guid: c1737e3f93a78b54ab848a52b1e98a57
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

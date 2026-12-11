@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ec1d1330d36dd44be1f8a7bddb48a4, type: 3}
+  m_Name: Meteorite
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.SpellData
+  id: spell-01
+  displayName: Meteorite
+  element: 0
+  category: 1
+  damage: 55
+  radius: 2
+  width: 0
+  range: 0
+  minimumTravelSeconds: 1
+  speed: 0
+  durationSeconds: 0
+  status: 1
+  ignoreAffinity: 0
+  executeOrdinary: 0
+  knockback: 0
+  secondaryCount: 3
+  secondaryDamage: 20
+  secondaryRadius: 0.75
+  secondaryOffset: 1.5
+  secondaryDelayBeats: 1
+  chainStartRadius: 0
+  chainJumpRadius: 0
+  finalRadius: 0
+  shieldHp: 0
+  occupiedTargetChance: 0.8
+  icon: {fileID: 0}
+  visualPrefab: {fileID: 0}
+  castSound: {fileID: 0}
+  impactSound: {fileID: 0}
+  tuningNotes: Damage is raw HP, or HP/sec for Fire Wall, Flame Channel, Ice Rain
+    and Blizzard. Radius is center distance. Secondary fields apply to Meteorite,
+    Chain Lightning and Pillar Eruption. Shield HP applies only to Ice Barrier; final
+    radius/speed only to Rolling Boulder. Width applies to fire fields/beam and Stone
+    Wall. Other zero fields are unused. Category cooldown is in GameConfig.

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5171ef395fc165640baa240adaa3ce4f, type: 3}
+  m_Name: Wave17
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.WaveData
+  id: wave-17
+  nominalSeconds: 79
+  entries:
+  - enemy: {fileID: 11400000, guid: f91a373dc4a516343a077b90559f5f50, type: 2}
+    count: 30
+  - enemy: {fileID: 11400000, guid: 5ccb542f2b568d04f9b8ed9c69413d73, type: 2}
+    count: 30
+  - enemy: {fileID: 11400000, guid: 461c7de5696b76640b2296b04dc21607, type: 2}
+    count: 30
+  - enemy: {fileID: 11400000, guid: db110862f1f003a4b9363924bbf5f2f6, type: 2}
+    count: 18
+  boss: {fileID: 0}
+  bossTimeFraction: 0.2
+  burstMinimum: 3
+  burstMaximum: 6
+  burstEverySeconds: 6
+  shuffle: 1
+  healthMultiplier: 1
+  rewardOverride: -1

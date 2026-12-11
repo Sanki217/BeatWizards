@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b51c45430b7db934cbe1d82c1616417d, type: 3}
+  m_Name: Stormcaller
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.MageData
+  id: stormcaller
+  displayName: Stormcaller
+  unlockAchievement: reactions-100
+  kind: 2
+  description: "Conductivity: hitting Shocked enemies releases lightning nearby (25%
+    raw hit).\nEye of the Storm: Shock no longer accelerates enemies.\nThunderous
+    Tempo: Perfect Wind casts reduce other regular cooldowns by one beat.\nWeakness:
+    \u221210% Earth damage."
+  weakElement: 3
+  weakness: -0.1
+  baseDamageMultiplier: 1
+  deathExplosionHpFraction: 0
+  burningTargetBonus: 0
+  burnReactionChargeBonus: 0
+  deathExplosionRadius: 0
+  progressiveFreeze: 0
+  freezeReactionBonus: 0
+  shieldMultiplier: 1
+  conductivityRawFraction: 0.25
+  perfectCooldownReductionBeats: 1
+  conductivityRadius: 2.5
+  conductivityTargets: 1
+  removeShockSpeed: 1
+  knockbackDamagePerUnit: 0
+  aftershockRawFraction: 0
+  wallHealthBonus: 0
+  aftershockRadius: 0
+  alternatePerfectPoints: 0
+  overdriveThreshold: 0
+  overdriveDurationBeats: 0
+  sprite: {fileID: 0}
+  icon: {fileID: 0}
+  animation: {fileID: 0}
+  theme: {fileID: 0}

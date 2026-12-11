@@ -1,0 +1,420 @@
+Beat Wizards changed/new files
+Baseline: 001dbf8
+
+Modified tracked files:
+Packages/manifest.json
+Packages/packages-lock.json
+ProjectSettings/EditorBuildSettings.asset
+ProjectSettings/ProjectSettings.asset
+
+New files (including Unity metadata):
+Assets/BeatWizards.meta
+Assets/BeatWizards/Data.meta
+Assets/BeatWizards/Data/AchievementData.asset
+Assets/BeatWizards/Data/AchievementData.asset.meta
+Assets/BeatWizards/Data/Bosses.meta
+Assets/BeatWizards/Data/Bosses/AncientDragon.asset
+Assets/BeatWizards/Data/Bosses/AncientDragon.asset.meta
+Assets/BeatWizards/Data/Bosses/ElementalColossus.asset
+Assets/BeatWizards/Data/Bosses/ElementalColossus.asset.meta
+Assets/BeatWizards/Data/Bosses/GiantGoblin.asset
+Assets/BeatWizards/Data/Bosses/GiantGoblin.asset.meta
+Assets/BeatWizards/Data/Bosses/GreaterElemental.asset
+Assets/BeatWizards/Data/Bosses/GreaterElemental.asset.meta
+Assets/BeatWizards/Data/Controls.inputactions
+Assets/BeatWizards/Data/Controls.inputactions.meta
+Assets/BeatWizards/Data/DifficultyData.asset
+Assets/BeatWizards/Data/DifficultyData.asset.meta
+Assets/BeatWizards/Data/Enemies.meta
+Assets/BeatWizards/Data/Enemies/Bat.asset
+Assets/BeatWizards/Data/Enemies/Bat.asset.meta
+Assets/BeatWizards/Data/Enemies/FireImp.asset
+Assets/BeatWizards/Data/Enemies/FireImp.asset.meta
+Assets/BeatWizards/Data/Enemies/Goblin.asset
+Assets/BeatWizards/Data/Enemies/Goblin.asset.meta
+Assets/BeatWizards/Data/Enemies/GreaterFireImp.asset
+Assets/BeatWizards/Data/Enemies/GreaterFireImp.asset.meta
+Assets/BeatWizards/Data/Enemies/GreaterIceElemental.asset
+Assets/BeatWizards/Data/Enemies/GreaterIceElemental.asset.meta
+Assets/BeatWizards/Data/Enemies/GreaterStoneGolem.asset
+Assets/BeatWizards/Data/Enemies/GreaterStoneGolem.asset.meta
+Assets/BeatWizards/Data/Enemies/GreaterStormSpirit.asset
+Assets/BeatWizards/Data/Enemies/GreaterStormSpirit.asset.meta
+Assets/BeatWizards/Data/Enemies/IceElemental.asset
+Assets/BeatWizards/Data/Enemies/IceElemental.asset.meta
+Assets/BeatWizards/Data/Enemies/Ogre.asset
+Assets/BeatWizards/Data/Enemies/Ogre.asset.meta
+Assets/BeatWizards/Data/Enemies/Rat.asset
+Assets/BeatWizards/Data/Enemies/Rat.asset.meta
+Assets/BeatWizards/Data/Enemies/StoneGolem.asset
+Assets/BeatWizards/Data/Enemies/StoneGolem.asset.meta
+Assets/BeatWizards/Data/Enemies/StormSpirit.asset
+Assets/BeatWizards/Data/Enemies/StormSpirit.asset.meta
+Assets/BeatWizards/Data/GameConfig.asset
+Assets/BeatWizards/Data/GameConfig.asset.meta
+Assets/BeatWizards/Data/Mages.meta
+Assets/BeatWizards/Data/Mages/Chronomancer.asset
+Assets/BeatWizards/Data/Mages/Chronomancer.asset.meta
+Assets/BeatWizards/Data/Mages/Cryomancer.asset
+Assets/BeatWizards/Data/Mages/Cryomancer.asset.meta
+Assets/BeatWizards/Data/Mages/Geomancer.asset
+Assets/BeatWizards/Data/Mages/Geomancer.asset.meta
+Assets/BeatWizards/Data/Mages/Pyromancer.asset
+Assets/BeatWizards/Data/Mages/Pyromancer.asset.meta
+Assets/BeatWizards/Data/Mages/Stormcaller.asset
+Assets/BeatWizards/Data/Mages/Stormcaller.asset.meta
+Assets/BeatWizards/Data/ReactionData.asset
+Assets/BeatWizards/Data/ReactionData.asset.meta
+Assets/BeatWizards/Data/Spells.meta
+Assets/BeatWizards/Data/Spells/Blizzard.asset
+Assets/BeatWizards/Data/Spells/Blizzard.asset.meta
+Assets/BeatWizards/Data/Spells/ChainLightning.asset
+Assets/BeatWizards/Data/Spells/ChainLightning.asset.meta
+Assets/BeatWizards/Data/Spells/FireWall.asset
+Assets/BeatWizards/Data/Spells/FireWall.asset.meta
+Assets/BeatWizards/Data/Spells/Fireball.asset
+Assets/BeatWizards/Data/Spells/Fireball.asset.meta
+Assets/BeatWizards/Data/Spells/FlameChannel.asset
+Assets/BeatWizards/Data/Spells/FlameChannel.asset.meta
+Assets/BeatWizards/Data/Spells/IceBarrier.asset
+Assets/BeatWizards/Data/Spells/IceBarrier.asset.meta
+Assets/BeatWizards/Data/Spells/IceBolt.asset
+Assets/BeatWizards/Data/Spells/IceBolt.asset.meta
+Assets/BeatWizards/Data/Spells/IceRain.asset
+Assets/BeatWizards/Data/Spells/IceRain.asset.meta
+Assets/BeatWizards/Data/Spells/LightningStrike.asset
+Assets/BeatWizards/Data/Spells/LightningStrike.asset.meta
+Assets/BeatWizards/Data/Spells/Meteorite.asset
+Assets/BeatWizards/Data/Spells/Meteorite.asset.meta
+Assets/BeatWizards/Data/Spells/PillarEruption.asset
+Assets/BeatWizards/Data/Spells/PillarEruption.asset.meta
+Assets/BeatWizards/Data/Spells/RollingBoulder.asset
+Assets/BeatWizards/Data/Spells/RollingBoulder.asset.meta
+Assets/BeatWizards/Data/Spells/StonePillar.asset
+Assets/BeatWizards/Data/Spells/StonePillar.asset.meta
+Assets/BeatWizards/Data/Spells/StoneWall.asset
+Assets/BeatWizards/Data/Spells/StoneWall.asset.meta
+Assets/BeatWizards/Data/Spells/Thunderstorm.asset
+Assets/BeatWizards/Data/Spells/Thunderstorm.asset.meta
+Assets/BeatWizards/Data/Spells/WindBlast.asset
+Assets/BeatWizards/Data/Spells/WindBlast.asset.meta
+Assets/BeatWizards/Data/Upgrades.meta
+Assets/BeatWizards/Data/Upgrades/01_ArcanePower.asset
+Assets/BeatWizards/Data/Upgrades/01_ArcanePower.asset.meta
+Assets/BeatWizards/Data/Upgrades/02_Precision.asset
+Assets/BeatWizards/Data/Upgrades/02_Precision.asset.meta
+Assets/BeatWizards/Data/Upgrades/03_Devastation.asset
+Assets/BeatWizards/Data/Upgrades/03_Devastation.asset.meta
+Assets/BeatWizards/Data/Upgrades/04_Destruction.asset
+Assets/BeatWizards/Data/Upgrades/04_Destruction.asset.meta
+Assets/BeatWizards/Data/Upgrades/05_Expansion.asset
+Assets/BeatWizards/Data/Upgrades/05_Expansion.asset.meta
+Assets/BeatWizards/Data/Upgrades/06_Quickcasting.asset
+Assets/BeatWizards/Data/Upgrades/06_Quickcasting.asset.meta
+Assets/BeatWizards/Data/Upgrades/07_Bombardment.asset
+Assets/BeatWizards/Data/Upgrades/07_Bombardment.asset.meta
+Assets/BeatWizards/Data/Upgrades/08_Resourcefulness.asset
+Assets/BeatWizards/Data/Upgrades/08_Resourcefulness.asset.meta
+Assets/BeatWizards/Data/Upgrades/09_Pyromancy.asset
+Assets/BeatWizards/Data/Upgrades/09_Pyromancy.asset.meta
+Assets/BeatWizards/Data/Upgrades/10_Wildfire.asset
+Assets/BeatWizards/Data/Upgrades/10_Wildfire.asset.meta
+Assets/BeatWizards/Data/Upgrades/11_Cryomancy.asset
+Assets/BeatWizards/Data/Upgrades/11_Cryomancy.asset.meta
+Assets/BeatWizards/Data/Upgrades/12_Winter'sGrasp.asset
+Assets/BeatWizards/Data/Upgrades/12_Winter'sGrasp.asset.meta
+Assets/BeatWizards/Data/Upgrades/13_Aeromancy.asset
+Assets/BeatWizards/Data/Upgrades/13_Aeromancy.asset.meta
+Assets/BeatWizards/Data/Upgrades/14_GaleForce.asset
+Assets/BeatWizards/Data/Upgrades/14_GaleForce.asset.meta
+Assets/BeatWizards/Data/Upgrades/15_Geomancy.asset
+Assets/BeatWizards/Data/Upgrades/15_Geomancy.asset.meta
+Assets/BeatWizards/Data/Upgrades/16_UnbreakableStone.asset
+Assets/BeatWizards/Data/Upgrades/16_UnbreakableStone.asset.meta
+Assets/BeatWizards/Data/Upgrades/17_Combustion.asset
+Assets/BeatWizards/Data/Upgrades/17_Combustion.asset.meta
+Assets/BeatWizards/Data/Upgrades/18_EternalFlame.asset
+Assets/BeatWizards/Data/Upgrades/18_EternalFlame.asset.meta
+Assets/BeatWizards/Data/Upgrades/19_Permafrost.asset
+Assets/BeatWizards/Data/Upgrades/19_Permafrost.asset.meta
+Assets/BeatWizards/Data/Upgrades/20_EndlessWinter.asset
+Assets/BeatWizards/Data/Upgrades/20_EndlessWinter.asset.meta
+Assets/BeatWizards/Data/Upgrades/21_Overcharge.asset
+Assets/BeatWizards/Data/Upgrades/21_Overcharge.asset.meta
+Assets/BeatWizards/Data/Upgrades/22_StaticCharge.asset
+Assets/BeatWizards/Data/Upgrades/22_StaticCharge.asset.meta
+Assets/BeatWizards/Data/Upgrades/23_Concussion.asset
+Assets/BeatWizards/Data/Upgrades/23_Concussion.asset.meta
+Assets/BeatWizards/Data/Upgrades/24_ElementalChaos.asset
+Assets/BeatWizards/Data/Upgrades/24_ElementalChaos.asset.meta
+Assets/BeatWizards/Data/Upgrades/25_PerfectPitch.asset
+Assets/BeatWizards/Data/Upgrades/25_PerfectPitch.asset.meta
+Assets/BeatWizards/Data/Upgrades/26_GoodVibrations.asset
+Assets/BeatWizards/Data/Upgrades/26_GoodVibrations.asset.meta
+Assets/BeatWizards/Data/Upgrades/27_Metronome.asset
+Assets/BeatWizards/Data/Upgrades/27_Metronome.asset.meta
+Assets/BeatWizards/Data/Upgrades/28_Crescendo.asset
+Assets/BeatWizards/Data/Upgrades/28_Crescendo.asset.meta
+Assets/BeatWizards/Data/Upgrades/29_Resonance.asset
+Assets/BeatWizards/Data/Upgrades/29_Resonance.asset.meta
+Assets/BeatWizards/Data/Upgrades/30_Amplification.asset
+Assets/BeatWizards/Data/Upgrades/30_Amplification.asset.meta
+Assets/BeatWizards/Data/Upgrades/31_Reinforcement.asset
+Assets/BeatWizards/Data/Upgrades/31_Reinforcement.asset.meta
+Assets/BeatWizards/Data/Upgrades/32_Fortification.asset
+Assets/BeatWizards/Data/Upgrades/32_Fortification.asset.meta
+Assets/BeatWizards/Data/Upgrades/33_Regeneration.asset
+Assets/BeatWizards/Data/Upgrades/33_Regeneration.asset.meta
+Assets/BeatWizards/Data/Upgrades/34_Prosperity.asset
+Assets/BeatWizards/Data/Upgrades/34_Prosperity.asset.meta
+Assets/BeatWizards/Data/Upgrades/35_Bargaining.asset
+Assets/BeatWizards/Data/Upgrades/35_Bargaining.asset.meta
+Assets/BeatWizards/Data/Upgrades/36_GlassCannon.asset
+Assets/BeatWizards/Data/Upgrades/36_GlassCannon.asset.meta
+Assets/BeatWizards/Data/Upgrades/37_ElementalObsession.asset
+Assets/BeatWizards/Data/Upgrades/37_ElementalObsession.asset.meta
+Assets/BeatWizards/Data/Upgrades/38_Perfectionist.asset
+Assets/BeatWizards/Data/Upgrades/38_Perfectionist.asset.meta
+Assets/BeatWizards/Data/Upgrades/39_TimeDistortion.asset
+Assets/BeatWizards/Data/Upgrades/39_TimeDistortion.asset.meta
+Assets/BeatWizards/Data/Upgrades/40_Cataclysm.asset
+Assets/BeatWizards/Data/Upgrades/40_Cataclysm.asset.meta
+Assets/BeatWizards/Data/Waves.meta
+Assets/BeatWizards/Data/Waves/Wave01.asset
+Assets/BeatWizards/Data/Waves/Wave01.asset.meta
+Assets/BeatWizards/Data/Waves/Wave02.asset
+Assets/BeatWizards/Data/Waves/Wave02.asset.meta
+Assets/BeatWizards/Data/Waves/Wave03.asset
+Assets/BeatWizards/Data/Waves/Wave03.asset.meta
+Assets/BeatWizards/Data/Waves/Wave04.asset
+Assets/BeatWizards/Data/Waves/Wave04.asset.meta
+Assets/BeatWizards/Data/Waves/Wave05.asset
+Assets/BeatWizards/Data/Waves/Wave05.asset.meta
+Assets/BeatWizards/Data/Waves/Wave06.asset
+Assets/BeatWizards/Data/Waves/Wave06.asset.meta
+Assets/BeatWizards/Data/Waves/Wave07.asset
+Assets/BeatWizards/Data/Waves/Wave07.asset.meta
+Assets/BeatWizards/Data/Waves/Wave08.asset
+Assets/BeatWizards/Data/Waves/Wave08.asset.meta
+Assets/BeatWizards/Data/Waves/Wave09.asset
+Assets/BeatWizards/Data/Waves/Wave09.asset.meta
+Assets/BeatWizards/Data/Waves/Wave10.asset
+Assets/BeatWizards/Data/Waves/Wave10.asset.meta
+Assets/BeatWizards/Data/Waves/Wave11.asset
+Assets/BeatWizards/Data/Waves/Wave11.asset.meta
+Assets/BeatWizards/Data/Waves/Wave12.asset
+Assets/BeatWizards/Data/Waves/Wave12.asset.meta
+Assets/BeatWizards/Data/Waves/Wave13.asset
+Assets/BeatWizards/Data/Waves/Wave13.asset.meta
+Assets/BeatWizards/Data/Waves/Wave14.asset
+Assets/BeatWizards/Data/Waves/Wave14.asset.meta
+Assets/BeatWizards/Data/Waves/Wave15.asset
+Assets/BeatWizards/Data/Waves/Wave15.asset.meta
+Assets/BeatWizards/Data/Waves/Wave16.asset
+Assets/BeatWizards/Data/Waves/Wave16.asset.meta
+Assets/BeatWizards/Data/Waves/Wave17.asset
+Assets/BeatWizards/Data/Waves/Wave17.asset.meta
+Assets/BeatWizards/Data/Waves/Wave18.asset
+Assets/BeatWizards/Data/Waves/Wave18.asset.meta
+Assets/BeatWizards/Data/Waves/Wave19.asset
+Assets/BeatWizards/Data/Waves/Wave19.asset.meta
+Assets/BeatWizards/Data/Waves/Wave20.asset
+Assets/BeatWizards/Data/Waves/Wave20.asset.meta
+Assets/BeatWizards/Editor.meta
+Assets/BeatWizards/Editor/BeatWizards.Editor.asmdef
+Assets/BeatWizards/Editor/BeatWizards.Editor.asmdef.meta
+Assets/BeatWizards/Editor/ContentSeeds.cs
+Assets/BeatWizards/Editor/ContentSeeds.cs.meta
+Assets/BeatWizards/Editor/EditorAutomation.cs
+Assets/BeatWizards/Editor/EditorAutomation.cs.meta
+Assets/BeatWizards/Editor/PrototypeSetup.cs
+Assets/BeatWizards/Editor/PrototypeSetup.cs.meta
+Assets/BeatWizards/Placeholders.meta
+Assets/BeatWizards/Placeholders/Accent.wav
+Assets/BeatWizards/Placeholders/Accent.wav.meta
+Assets/BeatWizards/Placeholders/Click.wav
+Assets/BeatWizards/Placeholders/Click.wav.meta
+Assets/BeatWizards/Placeholders/Square.png
+Assets/BeatWizards/Placeholders/Square.png.meta
+Assets/BeatWizards/Prefabs.meta
+Assets/BeatWizards/Prefabs/BossProjectile.prefab
+Assets/BeatWizards/Prefabs/BossProjectile.prefab.meta
+Assets/BeatWizards/Prefabs/DamageNumber.prefab
+Assets/BeatWizards/Prefabs/DamageNumber.prefab.meta
+Assets/BeatWizards/Prefabs/Effect.prefab
+Assets/BeatWizards/Prefabs/Effect.prefab.meta
+Assets/BeatWizards/Prefabs/Enemy.prefab
+Assets/BeatWizards/Prefabs/Enemy.prefab.meta
+Assets/BeatWizards/Scenes.meta
+Assets/BeatWizards/Scenes/BeatWizards.unity
+Assets/BeatWizards/Scenes/BeatWizards.unity.meta
+Assets/BeatWizards/Scripts.meta
+Assets/BeatWizards/Scripts/AchievementData.cs
+Assets/BeatWizards/Scripts/AchievementData.cs.meta
+Assets/BeatWizards/Scripts/BeatClock.cs
+Assets/BeatWizards/Scripts/BeatClock.cs.meta
+Assets/BeatWizards/Scripts/BeatWizards.asmdef
+Assets/BeatWizards/Scripts/BeatWizards.asmdef.meta
+Assets/BeatWizards/Scripts/BossProjectile.cs
+Assets/BeatWizards/Scripts/BossProjectile.cs.meta
+Assets/BeatWizards/Scripts/CityAmbient.cs
+Assets/BeatWizards/Scripts/CityAmbient.cs.meta
+Assets/BeatWizards/Scripts/Combat.cs
+Assets/BeatWizards/Scripts/Combat.cs.meta
+Assets/BeatWizards/Scripts/DevelopmentSmoke.cs
+Assets/BeatWizards/Scripts/DevelopmentSmoke.cs.meta
+Assets/BeatWizards/Scripts/DifficultyData.cs
+Assets/BeatWizards/Scripts/DifficultyData.cs.meta
+Assets/BeatWizards/Scripts/Effects.cs
+Assets/BeatWizards/Scripts/Effects.cs.meta
+Assets/BeatWizards/Scripts/Enemy.cs
+Assets/BeatWizards/Scripts/Enemy.cs.meta
+Assets/BeatWizards/Scripts/EnemyData.cs
+Assets/BeatWizards/Scripts/EnemyData.cs.meta
+Assets/BeatWizards/Scripts/GameConfig.cs
+Assets/BeatWizards/Scripts/GameConfig.cs.meta
+Assets/BeatWizards/Scripts/GameFlow.cs
+Assets/BeatWizards/Scripts/GameFlow.cs.meta
+Assets/BeatWizards/Scripts/GameTypes.cs
+Assets/BeatWizards/Scripts/GameTypes.cs.meta
+Assets/BeatWizards/Scripts/GameUI.cs
+Assets/BeatWizards/Scripts/GameUI.cs.meta
+Assets/BeatWizards/Scripts/InputController.cs
+Assets/BeatWizards/Scripts/InputController.cs.meta
+Assets/BeatWizards/Scripts/MageData.cs
+Assets/BeatWizards/Scripts/MageData.cs.meta
+Assets/BeatWizards/Scripts/MusicController.cs
+Assets/BeatWizards/Scripts/MusicController.cs.meta
+Assets/BeatWizards/Scripts/PlayerStats.cs
+Assets/BeatWizards/Scripts/PlayerStats.cs.meta
+Assets/BeatWizards/Scripts/Progress.cs
+Assets/BeatWizards/Scripts/Progress.cs.meta
+Assets/BeatWizards/Scripts/PrototypeDebug.cs
+Assets/BeatWizards/Scripts/PrototypeDebug.cs.meta
+Assets/BeatWizards/Scripts/ReactionData.cs
+Assets/BeatWizards/Scripts/ReactionData.cs.meta
+Assets/BeatWizards/Scripts/Rhythm.cs
+Assets/BeatWizards/Scripts/Rhythm.cs.meta
+Assets/BeatWizards/Scripts/SaveGame.cs
+Assets/BeatWizards/Scripts/SaveGame.cs.meta
+Assets/BeatWizards/Scripts/Shop.cs
+Assets/BeatWizards/Scripts/Shop.cs.meta
+Assets/BeatWizards/Scripts/SpellCaster.cs
+Assets/BeatWizards/Scripts/SpellCaster.cs.meta
+Assets/BeatWizards/Scripts/SpellData.cs
+Assets/BeatWizards/Scripts/SpellData.cs.meta
+Assets/BeatWizards/Scripts/UpgradeData.cs
+Assets/BeatWizards/Scripts/UpgradeData.cs.meta
+Assets/BeatWizards/Scripts/Wall.cs
+Assets/BeatWizards/Scripts/Wall.cs.meta
+Assets/BeatWizards/Scripts/WaveData.cs
+Assets/BeatWizards/Scripts/WaveData.cs.meta
+Assets/BeatWizards/Scripts/WaveManager.cs
+Assets/BeatWizards/Scripts/WaveManager.cs.meta
+Assets/BeatWizards/Tests.meta
+Assets/BeatWizards/Tests/EditMode.meta
+Assets/BeatWizards/Tests/EditMode/BeatWizards.EditModeTests.asmdef
+Assets/BeatWizards/Tests/EditMode/BeatWizards.EditModeTests.asmdef.meta
+Assets/BeatWizards/Tests/EditMode/RulesTests.cs
+Assets/BeatWizards/Tests/EditMode/RulesTests.cs.meta
+Assets/BeatWizards/Tests/PlayMode.meta
+Assets/BeatWizards/Tests/PlayMode/BeatWizards.PlayModeTests.asmdef
+Assets/BeatWizards/Tests/PlayMode/BeatWizards.PlayModeTests.asmdef.meta
+Assets/BeatWizards/Tests/PlayMode/GameplayTests.cs
+Assets/BeatWizards/Tests/PlayMode/GameplayTests.cs.meta
+Assets/TextMesh Pro.meta
+Assets/TextMesh Pro/Fonts.meta
+Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta
+Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta
+Assets/TextMesh Pro/Resources.meta
+Assets/TextMesh Pro/Resources/Fonts & Materials.meta
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta
+Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt
+Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta
+Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt
+Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta
+Assets/TextMesh Pro/Resources/Sprite Assets.meta
+Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset
+Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta
+Assets/TextMesh Pro/Resources/Style Sheets.meta
+Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta
+Assets/TextMesh Pro/Resources/TMP Settings.asset
+Assets/TextMesh Pro/Resources/TMP Settings.asset.meta
+Assets/TextMesh Pro/Shaders.meta
+Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl
+Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta
+Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta
+Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta
+Assets/TextMesh Pro/Shaders/TMPro.cginc
+Assets/TextMesh Pro/Shaders/TMPro.cginc.meta
+Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta
+Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc
+Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta
+Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta
+Assets/TextMesh Pro/Sprites.meta
+Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta
+Assets/TextMesh Pro/Sprites/EmojiOne.json
+Assets/TextMesh Pro/Sprites/EmojiOne.json.meta
+Assets/TextMesh Pro/Sprites/EmojiOne.png
+Assets/TextMesh Pro/Sprites/EmojiOne.png.meta
+BALANCING.md
+Docs/AI/UnityProjectContext.md
+IMPLEMENTATION_STATUS.md
+ProjectSettings/SceneTemplateSettings.json
+README.md
+Validation/.gitignore
+Validation/PlayerSmoke/01-menu.png
+Validation/PlayerSmoke/02-city-shop.png
+Validation/PlayerSmoke/03-combat.png
+Validation/PlayerSmoke/04-pause.png
+Validation/PlayerSmoke/05-crowded.png
+Validation/PlayerSmoke/player-smoke.txt
+Validation/editmode.xml
+Validation/playmode.xml

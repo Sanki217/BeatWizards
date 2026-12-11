@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ec1d1330d36dd44be1f8a7bddb48a4, type: 3}
+  m_Name: ChainLightning
+  m_EditorClassIdentifier: BeatWizards::BeatWizards.SpellData
+  id: spell-09
+  displayName: Chain Lightning
+  element: 2
+  category: 1
+  damage: 55
+  radius: 0
+  width: 0
+  range: 0
+  minimumTravelSeconds: 0
+  speed: 0
+  durationSeconds: 0
+  status: 3
+  ignoreAffinity: 0
+  executeOrdinary: 0
+  knockback: 0
+  secondaryCount: 10
+  secondaryDamage: 0
+  secondaryRadius: 0
+  secondaryOffset: 0
+  secondaryDelayBeats: 1
+  chainStartRadius: 1.5
+  chainJumpRadius: 2.5
+  chainDelayBeats: 1
+  finalRadius: 0
+  shieldHp: 0
+  occupiedTargetChance: 0.8
+  icon: {fileID: 0}
+  visualPrefab: {fileID: 0}
+  castSound: {fileID: 0}
+  impactSound: {fileID: 0}
+  tuningNotes: Chain Delay Beats is the minimum wait from the input timestamp, rounded
+    up to a whole beat. All chain hits, lightning lines and impact audio resolve
+    together on that beat. Secondary Count limits distinct targets; Chain Start Radius
+    and Chain Jump Radius control targeting at impact. Damage is raw HP per target.
